@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "830961486560",
+    "firebase_url": "https://seaqueatdb-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "seaqueatdb",
+    "storage_bucket": "seaqueatdb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:830961486560:android:3d807525cb4634a6aa9e85",
+        "android_client_info": {
+          "package_name": "com.example.see_adventure"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "830961486560-42gsja4enkch07o6kqnmhvt3vba9i913.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.see_adventure",
+            "certificate_hash": "ecbb9a7fc8b44f36cbd5834a04a963f6230a6041"
+          }
+        },
+        {
+          "client_id": "830961486560-gma54uir27fahedupi1es2lo8gind06j.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzsz0U192R6uuLtWbMIcLpCYYtJBwTx2M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "830961486560-gma54uir27fahedupi1es2lo8gind06j.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
